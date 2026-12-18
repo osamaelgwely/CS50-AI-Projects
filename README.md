@@ -1,5 +1,5 @@
 # CS50’s Introduction to Artificial Intelligence with Python
-
+## Harvard University
 This repository contains my projects and implementations from **Harvard University’s CS50 AI** course, covering search algorithms, knowledge representation, probability, optimization, machine learning, neural networks, and natural language processing.
 
 > **Note:** This repository is maintained for **portfolio and demonstration purposes only**, in accordance with CS50's academic honesty guidelines.
